@@ -124,7 +124,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"variableName": "date",
-					"value": "@utc"
+					"value": "@utcnow('yyyy-MM-dd')"
 				}
 			}
 		],
