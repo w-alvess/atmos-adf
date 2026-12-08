@@ -112,8 +112,7 @@
 				"defaultValue": "brasilia"
 			},
 			"date": {
-				"type": "string",
-				"defaultValue": "@utcnow('yyyy-MM-dd')"
+				"type": "string"
 			}
 		},
 		"folder": {
