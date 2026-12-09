@@ -110,7 +110,7 @@
 											"type": "Expression"
 										},
 										"date": {
-											"value": "@variables('date')",
+											"value": "@formatDateTime(addDays(pipeline().parameters.starDate,item()), 'yyyy-MM-dd')",
 											"type": "Expression"
 										},
 										"apikey": {
@@ -130,7 +130,7 @@
 											"type": "Expression"
 										},
 										"date": {
-											"value": "@variables('date')",
+											"value": "@formatDateTime(addDays(pipeline().parameters.starDate,item()), 'yyyy-MM-dd')",
 											"type": "Expression"
 										},
 										"file_name": {
