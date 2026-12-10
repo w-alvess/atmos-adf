@@ -11,6 +11,9 @@
 			},
 			"file_name": {
 				"type": "string"
+			},
+			"id_estacao": {
+				"type": "string"
 			}
 		},
 		"folder": {
@@ -26,7 +29,7 @@
 					"type": "Expression"
 				},
 				"folderPath": {
-					"value": "@toLower(\n    concat(\n'landing/inmet/ano=',\ndataset().ano\n))",
+					"value": "@toLower(\n    concat(\n'landing/inmet/',\ndataset().id_estacao,\n'/ano=',\ndataset().ano\n))",
 					"type": "Expression"
 				},
 				"fileSystem": "atmos-landing-dev-001"
