@@ -131,6 +131,10 @@
 										"ano": {
 											"value": "@item()",
 											"type": "Expression"
+										},
+										"file_name": {
+											"value": "@toLower(concat('atmos', pipeline().parameters.id_estacao,'-', formatDateTime(utcNow(), 'yyyyMMddHHmmss'), '.csv'))",
+											"type": "Expression"
 										}
 									}
 								}
