@@ -110,13 +110,7 @@
 							"inputs": [
 								{
 									"referenceName": "ds_bigquery_inmet_src_dev",
-									"type": "DatasetReference",
-									"parameters": {
-										"ano": {
-											"value": "@item()",
-											"type": "Expression"
-										}
-									}
+									"type": "DatasetReference"
 								}
 							],
 							"outputs": [
