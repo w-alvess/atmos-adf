@@ -26,7 +26,14 @@
 			{
 				"name": "set_year_list",
 				"type": "SetVariable",
-				"dependsOn": [],
+				"dependsOn": [
+					{
+						"activity": "web_get_apikey",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
 				"policy": {
 					"secureOutput": false,
 					"secureInput": false
@@ -38,6 +45,26 @@
 						"value": "@range(pipeline().parameters.startYear, add(sub(pipeline().parameters.endYear,pipeline().parameters.startYear),1))",
 						"type": "Expression"
 					}
+				}
+			},
+			{
+				"name": "foreach_ano",
+				"type": "ForEach",
+				"dependsOn": [
+					{
+						"activity": "set_year_list",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"userProperties": [],
+				"typeProperties": {
+					"items": {
+						"value": "@variables('year_list')",
+						"type": "Expression"
+					},
+					"batchCount": 5
 				}
 			}
 		],
